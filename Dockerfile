@@ -15,11 +15,12 @@ RUN apk add --no-cache curl tar ca-certificates nodejs npm chromium \
  && rm -rf /tmp/gh* \
  && curl -fsSL -o /usr/local/bin/cloudflared https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64 \
  && chmod +x /usr/local/bin/cloudflared \
- && npm install --global wrangler@latest \
+ && npm install --global wrangler@latest @openai/codex@0.178.0 \
  && PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm install --global playwright-core @playwright/mcp \
  && gh --version \
  && cloudflared --version \
  && wrangler --version \
+ && codex --version \
  && chromium --version \
  && playwright-mcp --version
 

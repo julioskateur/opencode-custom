@@ -12,6 +12,7 @@ Build automatique via GitHub Actions → `ghcr.io/julioskateur/opencode-custom:l
 | `gh` | CLI GitHub (binaire statique, dernière release) |
 | `cloudflared` | tunnels Cloudflare (binaire statique) |
 | `wrangler` | déploiements Cloudflare Pages |
+| `codex` | CLI OpenAI Codex (version 0.178.0) |
 | `chromium` | navigateur headless fourni par Alpine (musl-natif) |
 | `playwright-core` | pilotage du navigateur depuis un script Node |
 | `@playwright/mcp` | serveur MCP Playwright (outils navigateur pour l'agent) |
