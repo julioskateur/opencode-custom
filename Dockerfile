@@ -1,4 +1,4 @@
-FROM ghcr.io/anomalyco/opencode:2.0.7
+FROM ghcr.io/anomalyco/opencode:2.6.3
 
 # gh CLI et cloudflared en binaires statiques (fonctionne quelle que soit la distro de base)
 # Wrangler est installe via npm pour piloter les services developpeurs Cloudflare.
